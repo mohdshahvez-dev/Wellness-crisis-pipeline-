@@ -1,0 +1,18 @@
+[
+  {
+    "role_key": "ON_CALL_COUNSELOR",
+    "contact_label": "Tele MANAS / On-Call Crisis Helpline",
+    "phone": "14416",
+    "effective_from": "2026-01-01T00:00:00+00:00",
+    "valid_until": "2027-12-31T23:59:59+00:00",
+    "revision_id": "rev_2026_w49"
+  },
+  {
+    "role_key": "EMERGENCY_DISPATCH",
+    "contact_label": "National Emergency Response",
+    "phone": "112",
+    "effective_from": "2026-01-01T00:00:00+00:00",
+    "valid_until": "2027-12-31T23:59:59+00:00",
+    "revision_id": "rev_2026_w49"
+  }
+]
