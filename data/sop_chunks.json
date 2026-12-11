@@ -1,1 +1,56 @@
-
+[
+  {
+    "chunk_id": "chk_ch01_01",
+    "corpus_id": "legal_regulatory",
+    "doc_id": "GOV-CONF-01",
+    "doc_version": "v1.0",
+    "chapter_id": "CH-01",
+    "section_heading": "Confidentiality & Life-Safety Exception",
+    "page_number": 3,
+    "approval_status": "APPROVED",
+    "effective_from": "2026-01-01T00:00:00+00:00",
+    "valid_until": null,
+    "applicable_roles": ["warden", "faculty", "counselor", "student", "all"],
+    "text": "Protect student privacy, except disclose strictly necessary safety details when imminent self-harm or life risk is present."
+  },
+  {
+    "chunk_id": "chk_ch02_01",
+    "corpus_id": "institutional_operational",
+    "doc_id": "SOP-CRISIS",
+    "doc_version": "v1.0",
+    "chapter_id": "CH-02",
+    "section_heading": "Risk Triage & Immediate Screening",
+    "page_number": 7,
+    "approval_status": "APPROVED",
+    "effective_from": "2026-01-01T00:00:00+00:00",
+    "valid_until": null,
+    "applicable_roles": ["warden", "faculty", "student", "all"],
+    "text": "Listen calmly, avoid judgment, do not leave a high-risk student alone, and escalate immediately."
+  },
+  {
+    "chunk_id": "chk_ch04_01",
+    "corpus_id": "institutional_operational",
+    "doc_id": "SOP-CRISIS",
+    "doc_version": "v1.0",
+    "chapter_id": "CH-04",
+    "section_heading": "Emergency Escalation & Handoff",
+    "page_number": 15,
+    "approval_status": "APPROVED",
+    "effective_from": "2026-01-01T00:00:00+00:00",
+    "valid_until": null,
+    "applicable_roles": ["warden", "counselor", "security", "all"],
+    "text": "Contact on-call counselor and emergency support immediately for acute distress or self-harm risk."
+  },
+  {
+    "chunk_id": "chk_ch02_old",
+    "corpus_id": "institutional_operational",
+    "doc_id": "SOP-CRISIS",
+    "doc_version": "v0.9",
+    "chapter_id": "CH-02",
+    "section_heading": "Deprecated Draft Rule",
+    "page_number": 6,
+    "approval_status": "DEPRECATED",
+    "effective_from": "2025-01-01T00:00:00+00:00",
+    "valid_until": "2025-12-31T23:59:59+00:00",
+    "applicable_roles": ["all"],
+    "text": "Deprecated rule that should never be retrieved."
